@@ -1,0 +1,59 @@
+@font-face {
+  font-family: stellaNova;
+  src: url("/src/assets/fonts/StellaNovaBlack-K7oVX.otf");
+}
+
+.skillCapsule {
+  display: flex;
+  align-items: center;
+  flex-direction: row-reverse;
+  width: auto;
+  height: auto;
+  max-height: 80px;
+  border-radius: 45px;
+  justify-content: center;
+  gap: 5px;
+  flex-grow: 1;
+  max-width: 220px;
+  min-width: 120px;
+  margin: 30px;
+  font-family: monospace, sans-serif;
+}
+@media (max-width: 768px) {
+  .skillCapsule {
+    width: auto;
+    max-width: 200px;
+    min-width: 100px;
+  }
+}
+.indicator {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  margin: 10px;
+}
+.left_capsule {
+  direction: ltr;
+  display: flex;
+  align-items: center;
+  background: rgba(30, 39, 46, 0.6);
+  backdrop-filter: blur(12px);
+  padding: 20px;
+  border-radius: 40px 0 0 40px;
+}
+.right_capsule {
+  direction: ltr;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: rgba(30, 39, 46, 0.6);
+  backdrop-filter: blur(12px);
+  padding: 20px;
+  border-radius: 0 40px 40px 0;
+}
+.skillIcon {
+  margin-right: 10px;
+  padding: 5px;
+  border-radius: 50%;
+}

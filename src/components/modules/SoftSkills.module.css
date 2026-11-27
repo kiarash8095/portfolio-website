@@ -1,0 +1,98 @@
+@font-face {
+  font-family: Oswald;
+  src: url("/src/assets/fonts/Oswald-VariableFont_wght.ttf");
+}
+@font-face {
+  font-family: Fira;
+  src: url("/src/assets/fonts/FiraSans-Regular.ttf");
+}
+
+.wrapper
+{
+    margin-top: 15%;
+}
+.softSkills_wrapper {
+  --tw-gradient-from: rgb(9 132 227 / 0.3) var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(9 132 227 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+
+  width: 90%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 5% auto;
+
+}
+.inner_soft_skills {
+  display: flex;
+  align-items: center;
+  flex-direction: row-reverse;
+  justify-content: center;
+  background: rgba(30, 39, 46, 0.5);
+  backdrop-filter: blur(3px);
+  border: 1px solid rgba(9, 132, 227, 0.25);
+  box-shadow: 0px 12px 20px 0px #0984e340;
+  width: 51.5vw;
+  max-width: 400px;
+  margin: 0 auto;
+  border-radius: 50px;
+}
+.inner_soft_skills i {
+  padding: 8px;
+  background: rgb(9 132 227 / 0.2);
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  margin-right: 30px;
+}
+.inner_soft_skills div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-family: Oswald, sans-serif;
+  line-height: 5px;
+}
+.inner_soft_skills div p
+{
+    color: #7b7b7b;
+}
+.softSkillDiv {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(30, 39, 46, 0.5);
+  backdrop-filter: blur(3px);
+  padding: 1.5rem;
+  border: 1px solid rgba(9, 132, 227, 0.25);
+  width: 205px;
+  border-radius: 25px;
+  transition: all .2s ease;
+  cursor: pointer;
+}
+.softSkillDiv:hover
+{
+    transform: scale(1.05);
+    box-shadow: 0px 2px 20px 0px #0984e340;
+}
+.softSkillDiv:hover .iconDiv
+{
+    box-shadow: 0px 2px 20px 0px #0985e3af;
+}
+.iconDiv {
+  background: linear-gradient(322deg, rgb(9 132 227 / 41%) 0%, rgb(9 9 121 / 23%) 100%, rgba(0, 212, 255, 1) 100%);
+    padding: 16px;
+    border-radius: 17px;
+    display: flex;
+    transition: all .2s ease;
+}
+.skillName {
+    font-family: Oswald, sans-serif;
+    font-size: 1.4rem;
+}
+.skillDesc {
+    font-family: Fira, sans-serif;
+    text-align: center;
+    color: #a1a1a1;
+}

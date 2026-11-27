@@ -1,0 +1,226 @@
+@font-face {
+  font-family: Oswald;
+  src: url('/src/assets/fonts/Oswald-VariableFont_wght.ttf');
+}
+
+.skillsWrapper
+{
+    margin-bottom: 30%;
+    margin-top: 10%;
+}
+
+
+
+
+/*  */
+
+.cardWrapper{
+  --r: 45px;
+        --vDepth: 7.5vw;
+    --vWidth: 56vw;
+    --gap: 6.5vw;      /* فاصله‌ی بین دو ضلع V ها */
+
+  width: 88%;
+  margin: 60px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translateZ(0);
+  
+}
+
+
+/* شکل 1 */
+.card1{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-direction: row-reverse;
+  width: 64%;
+  height: 130px;
+  background: rgba(30, 39, 46, 0.5);
+    backdrop-filter: blur(3px);
+    border: 1px solid rgba(9, 132, 227, 0.25);
+  border-radius: var(--r);
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    box-shadow: inset 0px 11px 32px 0px rgb(0 0 255 / 34%);
+
+
+  clip-path: polygon(
+    0% 0%,
+    100% 0%,
+    100% calc(100% - var(--vDepth)),
+    50% 100%,
+    0% calc(100% - var(--vDepth))
+  );
+}
+.innerCard1
+{
+        display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    position: absolute;
+    top: -13px;
+    /* left: 2vw;
+    right: 9vw; */
+    margin: 0 auto;
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    font-family: Oswald, sans-serif;
+}
+.innerCard1 i
+{
+    display: flex;
+    align-items: center;
+}
+
+/* شکل 2 */
+.card2{
+  width: 100%;
+  background: rgb(30 39 46 / 8%);
+    backdrop-filter: blur(3px);
+    /* border: 1px solid rgba(9, 132, 227, 0.25); */
+  border-radius: var(--r);
+  padding: 80px 0 40px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+
+  /* مهم: همین فرمول باید دقیقا با card1 هم‌مرکز باشد */
+  clip-path: polygon(
+    0% 0%,
+    calc(50% - (var(--vWidth)/2)) 0%,
+    50% var(--vDepth),
+    calc(50% + (var(--vWidth)/2)) 0%,
+    100% 0%,
+    100% 100%,
+    0% 100%
+  );
+
+  /* همپوشانی کنترل‌شده */
+  margin-top: calc(-1 * var(--gap));
+}
+
+/* ===== مهارت‌ها ===== */
+
+.skills{
+  display: flex;
+    flex-direction: row-reverse;
+    gap: 30px;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.skill{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 320px;
+  padding: 14px 24px;
+  border-radius: 999px;
+  background: linear-gradient(135deg,#1e272e,#2d3436);
+  color: white;
+  font-weight: 500;
+  box-shadow: 0 8px 18px rgba(0,0,0,.15);
+}
+
+.level{
+  opacity: .8;
+}
+
+.line
+{
+  width: 200px;
+  height: 5px;
+  border-radius: 25px;
+  background: radial-gradient(#0984E3 8%, transparent);
+    margin: 0 auto;
+    transform: translateY(-53px);
+}
+
+/*  */
+
+.introH2
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Oswald, sans-serif;
+    font-size: 2.6rem;
+    direction: ltr;
+    text-shadow: 5px 6px 20px #000;
+    flex-wrap: wrap;
+}
+.text_glow
+{
+    text-shadow: 0 0 20px rgba(9, 132, 227, 0.5), 0 0 40px rgba(9, 132, 227, 0.3);
+}
+.secondH2
+{
+        background: linear-gradient(135deg, #0984e3 0%, #74b9ff 100%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.skillsDesc
+{
+    text-align: center;
+    direction: ltr;
+    text-align: center;
+    direction: ltr;
+    padding: 5px;
+    background: #1d1d279c;
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 25px;
+    backdrop-filter: blur(3px);
+    border-radius: 20px;
+    font-family: monospace, sans-serif;
+}
+
+
+
+.h2_span_div
+{
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* margin-left: 27px; */
+    text-align: center;
+    font-size: 1rem;
+}
+.h2_span_div span
+{
+  color: #999999;
+}
+.cpu_icon
+{
+    padding: 8px;
+    border-radius: 15px;
+    background-color: rgb(9 132 227 / 0.2);
+}
+
+
+
+@media (max-width: 768px)
+{
+    .skillCapsulesDiv
+    {
+        width: 100%;
+        padding: 0 16px;
+        flex-direction: column;
+    align-items: center;
+    }
+    .cardWrapper
+    {
+        width: 94%;
+        --vDepth: 8.5vw;
+    --vWidth: 62vw;
+    --gap: 7.5vw;
+    }
+    /* .innerCard1
+    {
+        left: 6vw;
+    } */
+}
